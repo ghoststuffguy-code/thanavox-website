@@ -1,0 +1,19 @@
+{
+  "name": "thanavox",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "check": "node scripts/check-content.mjs"
+  },
+  "dependencies": {
+    "@fontsource/figtree": "^5.2.10",
+    "@fontsource/syne": "^5.2.7"
+  },
+  "devDependencies": {
+    "vite": "^6.4.1"
+  }
+}
